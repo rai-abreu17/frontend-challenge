@@ -1,5 +1,18 @@
 # Desafio Frontend — Marketplace de NFTs
 
+## Entrega das semanas 5 e 6
+
+A demonstração começa na revisão de uma compra simulada. Ela cobre clique repetido, recuperação da mesma tentativa após timeout e recusa com o carrinho preservado.
+
+- **Rodar:** com Node.js 22.12 ou superior, execute `npm ci` e `npm run dev`. Abra [http://localhost:5173/checkout](http://localhost:5173/checkout).
+- **Testar:** execute `npx playwright install chromium` e `npm run test:e2e`. O relatório local abre com `npm run report`.
+- **Semana 5:** [glossário](GLOSSARIO.md), [cenários do cupom](docs/cupom-carrinho.feature), [OpenSpec](openspec/changes/cupom-carrinho/proposal.md), [TLC](.specs/features/cupom-carrinho/spec.md) e [comparação](DIFERENCAS.md).
+- **Semana 6:** [Research](RESEARCH.md), [ADR](docs/adr/0001-pedido-idempotente.md), [spec](docs/pedido-idempotente-spec.md), [implementação](IMPLEMENTACAO.md) e [revisão](REVIEW.md).
+
+Validação da semana 5: `npx --yes @fission-ai/openspec@2.2.0 validate cupom-carrinho --strict`. Para TLC, rode `python <pasta-da-skill>/scripts/validate_spec.py .specs/features/cupom-carrinho` usando o [validador oficial](https://github.com/tech-leads-club/agent-skills/tree/main/packages/skills-catalog/skills/%28development%29/tlc-spec-driven/scripts).
+
+## Enunciado original
+
 Implemente o **NFT Marketplace** em React e TypeScript, seguindo o [layout no Figma](https://www.figma.com/design/Ff0SksUi7UFtPWUO8kyNtw/Frontend-Challenge?node-id=0-1).
 
 O desafio avalia fidelidade visual, qualidade das interações, integração com APIs, gerenciamento de estado assíncrono, tempo real, acessibilidade e performance.
